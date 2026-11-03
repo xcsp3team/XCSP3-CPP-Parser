@@ -614,10 +614,9 @@ namespace XCSP3Core {
 
 
     class NodeIn : public NodeBinary {
-    protected :
 
-        std::vector<int> set;
     public :
+        std::vector<int> set;
         NodeIn() : NodeBinary("in", OIN) {}
 
 
@@ -634,10 +633,8 @@ namespace XCSP3Core {
     };
 
     class NodeNotIn : public NodeBinary {
-    protected :
-
-        std::vector<int> set;
     public :
+        std::vector<int> set;
         NodeNotIn() : NodeBinary("notin", ONOTIN) {}
 
 
